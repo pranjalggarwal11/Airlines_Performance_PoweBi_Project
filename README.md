@@ -1,2 +1,29 @@
-# Airlines_Performance_PoweBi_Project
-Developed an interactive Airlines Dashboard using Power BI, featuring dynamic slicers, data visualizations, airline analysis, and aircraft image integration to transform airline data into meaningful insights.
+
+# Airlines Dashboard | Power BI
+
+## Project Overview
+Developed an interactive Airlines Dashboard using Microsoft Power BI to analyze airline-related data and present key insights through dynamic visualizations.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+
+## Key Features
+- Interactive airline selection using slicers
+- Dynamic aircraft image display
+- Interactive charts and visualizations
+- Airline data analysis
+- User-friendly dashboard design
+
+## Project Objective
+To transform airline data into meaningful insights through interactive reporting and data visualization.
+
+## Dashboard Preview
+Add dashboard screenshots here.
+
+## Project Files
+- Power BI dashboard (.pbix)
+- Dataset (where permitted)
+- Dashboard screenshots
