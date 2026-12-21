@@ -21,9 +21,13 @@ Developed an interactive Airlines Dashboard using Microsoft Power BI to analyze 
 To transform airline data into meaningful insights through interactive reporting and data visualization.
 
 ## Dashboard Preview
-https://github.com/pranjalggarwal11/Airlines_Performance_PoweBi_Project/blob/main/Airline_Dashboard_Screenshot.png
+(https://github.com/pranjalggarwal11/Airlines_Performance_PoweBi_Project/blob/main/Airline_Dashboard_Screenshot.png)
 
 ## Project Files
 - Power BI dashboard (.pbix)
 - Dataset (where permitted)
 - Dashboard screenshots
+
+## Project Demo 
+    Watch the dashboard demonstration:
+    (https://github.com/pranjalggarwal11/Airlines_Performance_PoweBi_Project/blob/main/Airline-Project-Screen-Recording.mp4)
